@@ -1,3 +1,7 @@
+## SYSTEM VIDEO LINK
+https://drive.google.com/file/d/17_c6g-LHeQJoZK5kk03xivtKuCUi17Gf/view?usp=sharing
+
+
 # Brgy. San Isidro Scholarships Management System
 
 Scholarship portal with student/admin frontend, MySQL persistence, applicant identity verification, per-document review, and a Python FastAPI REST API using JWT bearer authentication. The original PHP API files are retained as a legacy reference/fallback; the updated frontend JavaScript is configured to call the Python API.
@@ -16,7 +20,7 @@ Scholarship portal with student/admin frontend, MySQL persistence, applicant ide
 - `docs/`: API documentation, system design/ERD, instructor approval note template
 - `postman/`: Postman collection
 - `tests/`: test log template
-- `contributions/`: one individual contribution statement template per partner
+
 
 ## Requirements
 
