@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/me"
+method: GET
+headers:
+  Authorization: "{{bearer_token_02ms}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('Invalid token rejected',()=>pm.response.to.have.status(401));
+    language: text/javascript
+order: 5000

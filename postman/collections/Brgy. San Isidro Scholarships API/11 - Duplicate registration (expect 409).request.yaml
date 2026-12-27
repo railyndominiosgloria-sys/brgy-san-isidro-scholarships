@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Sample Student",
+      "email": "{{testEmail}}",
+      "password": "{{testPassword}}",
+      "student_no": "SI-TEST-001",
+      "course": "BS Information Technology"
+    }
+scripts:
+  - type: afterResponse
+    code: pm.test('Duplicate email controlled',()=>pm.response.to.have.status(409));
+    language: text/javascript
+order: 11000

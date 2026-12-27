@@ -1,0 +1,11 @@
+$kind: http-request
+name: 10 - Student tries another user's document list (expect 403 or 404)
+url: "{{baseUrl}}/applications/999999/documents"
+method: GET
+headers:
+  Authorization: Bearer {{studentToken}}
+scripts:
+  - type: afterResponse
+    code: pm.test('Unknown/foreign resource not exposed',()=>pm.expect([403,404]).to.include(pm.response.code));
+    language: text/javascript
+order: 10000

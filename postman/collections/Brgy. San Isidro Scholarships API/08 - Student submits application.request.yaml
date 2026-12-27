@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/applications"
+method: POST
+headers:
+  Authorization: Bearer {{studentToken}}
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "scholarship_id": {{scholarshipId}},
+      "message": "Postman integration test application"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Application created or duplicate controlled response',()=>pm.expect([201,409,422]).to.include(pm.response.code));
+      if(pm.response.code===201){pm.collectionVariables.set('applicationId',pm.response.json().id);}
+    language: text/javascript
+order: 8000
