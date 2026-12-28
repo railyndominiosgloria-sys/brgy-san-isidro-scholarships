@@ -1,6 +1,3 @@
-## SYSTEM VIDEO LINK
-https://drive.google.com/file/d/17_c6g-LHeQJoZK5kk03xivtKuCUi17Gf/view?usp=sharing
-
 
 # Brgy. San Isidro Scholarships Management System
 
